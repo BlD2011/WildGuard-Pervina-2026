@@ -1,0 +1,351 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+    <link rel="icon" href="images/logo.webp">
+
+    <title>Pervina | WildGuard – Protect Wildlife</title>
+
+    <meta name="claude:search"
+          content="A wildlife conservation website with an interactive world map. Visitors pick a continent, meet endangered animals and preview a €4 virtual WildGuard card for each. Deep green, ivory and terracotta design.">
+
+    <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Noto+Serif&family=Noto+Sans:wght@400;600&family=Figtree:wght@400;600&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <!-- HEADER / NAVIGATION -->
+
+    <header>
+        <nav class="wrap" aria-label="Main">
+
+            <a class="logo"  href="#top">
+                                <img data-logo src="images/logo.webp" alt="" width="64" height="64">
+                Pervina | WildGuard
+            </a>
+
+            <a href="#explore">World map</a>
+
+            <a href="#friends">Gallery</a>
+
+            <a href="#how">How cards work</a>
+
+            <a href="#mission">Mission</a>
+
+            <a class="btn" href="#explore">
+                Choose an animal
+            </a>
+
+            <select id="lang"
+                    aria-label="Language / Јазик / Gjuha / Sprache">
+
+                <option value="en">English</option>
+                <option value="mk">Македонски</option>
+                <option value="sq">Shqip</option>
+                <option value="de">Deutsch</option>
+
+            </select>
+
+        </nav>
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main id="top">
+
+
+        <!-- HERO SECTION -->
+
+        <section class="hero">
+
+            <div class="wrap">
+
+                <div>
+
+                    <h1>
+                        Meet the wild lives worth protecting
+                    </h1>
+
+                    <p>
+                        Explore endangered animals where they really live,
+                        learn what threatens them, and choose one to stand beside.
+                    </p>
+
+                    <a class="btn" href="#explore">
+                        Explore the world map
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXPLORE / WORLD MAP SECTION -->
+
+        <section id="explore">
+
+            <div class="wrap">
+
+                <h2>Where do they live?</h2>
+
+                <p>
+                    Pick a continent, then choose an animal from the map or the list.
+                </p>
+
+                <div class="tabs" id="tabs"></div>
+
+                <div class="atlas">
+
+                    <div>
+
+                        <div id="map"
+                             role="img"
+                             aria-label="World map of endangered animals">
+                        </div>
+
+                        <p id="mapnote" aria-live="polite"></p>
+
+                    </div>
+
+                    <div id="list"></div>
+
+                </div>
+
+                <div id="detail" aria-live="polite"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- IMAGE BANNER -->
+
+        <div class="band photo" data-key="band"></div>
+
+
+        <!-- GALLERY SECTION -->
+
+        <section id="friends">
+
+            <div class="wrap">
+
+                <h2>Out in the wild</h2>
+
+                <p>
+                    More of the lives that share our planet.
+                </p>
+
+                <div class="gallery" id="gallery"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- HOW IT WORKS SECTION -->
+
+        <section class="how" id="how">
+
+            <div class="wrap">
+
+                <h2>
+                    From one card to a living discovery
+                </h2>
+
+                <ol>
+
+                    <li>
+
+                        <svg viewBox="0 0 24 24">
+                            <rect x="3" y="5" width="18" height="14" rx="2"/>
+                            <path d="m3 7 9 7 9-7"/>
+                        </svg>
+
+                        <h3>Get your card</h3>
+
+                        <p>
+                            Choose an animal. Its €4.00 digital card arrives by email.
+                        </p>
+
+                    </li>
+
+
+                    <li>
+
+                        <svg viewBox="0 0 24 24">
+                            <path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2m4-2v6h-6"/>
+                        </svg>
+
+                        <h3>Scan the code</h3>
+
+                        <p>
+                            Each card carries its own QR code for the WildGuard app.
+                        </p>
+
+                    </li>
+
+
+                    <li>
+
+                        <svg viewBox="0 0 24 24">
+                            <path d="M5 19C4 10 10 4 20 4c0 10-6 16-15 15Zm0 0 9-9"/>
+                        </svg>
+
+                        <h3>Discover your animal</h3>
+
+                        <p>
+                            Unlock the virtual animal, interact with it and learn about its world.
+                        </p>
+
+                    </li>
+
+                </ol>
+
+            </div>
+
+        </section>
+
+
+        <!-- OUR MISSION SECTION -->
+
+        <section id="mission">
+
+            <div class="wrap mission">
+
+                <div>
+
+                    <img class="badge"
+                         data-logo src="images/logo.webp"
+                         alt="Pervina WildGuard logo">
+
+                    <h2>Our mission</h2>
+
+                    <p>
+                        WildGuard exists to bring people closer to the endangered animals
+                        that share our planet. It is easier to care about protecting an
+                        animal once you know where it lives, how it survives and what
+                        puts it at risk.
+                    </p>
+
+                    <p>
+                        That is why we start with a map. Explore a continent, meet the
+                        animals that naturally live there and choose the one you want
+                        to discover. Your virtual card and its QR code open the way
+                        to that animal in the WildGuard app.
+                    </p>
+
+                    <p>
+                        Protecting wildlife also means protecting homes: forests,
+                        rivers, oceans, grasslands and ice. When a habitat is healthy,
+                        many other species that live there benefit too.
+                    </p>
+
+                    <p>
+                        WildGuard is more than a collection. It brings technology
+                        and education together so that curiosity can grow into care,
+                        and care into action.
+                    </p>
+
+                </div>
+
+
+                <ul>
+
+                    <li>
+                        <h3>What we work towards</h3>
+                    </li>
+
+                    <li>
+                        Raise awareness about endangered species.
+                    </li>
+
+                    <li>
+                        Teach people about wildlife and biodiversity.
+                    </li>
+
+                    <li>
+                        Encourage involvement in conservation.
+                    </li>
+
+                    <li>
+                        Promote the protection of animals and their natural habitats.
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="wrap foot">
+
+            <img data-logo src="images/logo.webp" alt="" width="72" height="72">
+
+            Pervina | WildGuard. Protect wildlife.
+            Conservation statuses follow the IUCN Red List.
+
+        </div>
+
+        <div class="cop">
+            © 2026 Pervina. All rights reserved.
+        </div>
+
+    </footer>
+
+
+    <!-- PURCHASE DIALOG -->
+
+    <dialog id="buy">
+
+        <img data-logo src="images/logo.webp" alt="" width="64" height="64">
+
+        <h3 id="buytitle"></h3>
+
+        <p>
+            Card sales aren’t open yet, so nothing will be charged
+            and no details are collected.
+        </p>
+
+        <form method="dialog">
+
+            <button class="btn">
+                Back to the animals
+            </button>
+
+        </form>
+
+    </dialog>
+
+
+    <!-- JAVASCRIPT FILES -->
+
+    <script src="https://cdn.jsdelivr.net/npm/jsvectormap@1.5.3/dist/js/jsvectormap.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/jsvectormap@1.5.3/dist/maps/world.js"></script>
+
+    <script src="script.js"></script>
+    <script src="payment.js"></script>
+
+</body>
+
+</html>
